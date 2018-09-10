@@ -74,7 +74,7 @@
 [markdown]:http://markdown.tw/
 [gfm]:https://github.github.com/gfm/
 
-1. 先 fork [se106a](https://github.com/cccnqu/se106a) 專案
+1. 先 fork [se107a](https://github.com/cccnqu/se107a) 專案
 2. 在上述 fork 專案的 wiki 寫電子筆記 (用 [markdown] 與 github 擴充語法 [gfm])
 3. 準備一本《專用筆記本》，在上面手寫筆記！
 4. 期中期末評分會參考你的《電子筆記、手寫筆記與 github fork 專案的 commit log)。
