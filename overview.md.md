@@ -2,6 +2,8 @@
 
 * [約耳測試: 邁向高品質的12個步驟](http://chinesetrad.joelonsoftware.com/Articles/TheJoelTest.html)
 
+測試所花的時間: 和功能點 (函數個數) 的平方成正比！ (如果你用人測，那麼要跑完 n^2 會很久，用程式自動測可加快數萬倍)
+
 ## 起源
 
 一個人：
