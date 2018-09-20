@@ -22,4 +22,7 @@ C
 
 * [Handling common JavaScript problems](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Cross_browser_testing/JavaScript)
 
+## Assert
 
+* 使用 assert
+* 使用 unit test/system test/ ....
