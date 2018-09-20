@@ -9,6 +9,9 @@
 
 ## JavaScript
 
+* https://medium.com/northcoders/understanding-bugs-and-errors-in-javascript-675ebb0a109a (讚！)
+* http://coredogs.com/lesson/finding-javascript-bugs.html
+* https://www.toptal.com/javascript/10-most-common-javascript-mistakes
 * https://www.artificialworlds.net/presentations/javascript-wtfs/javascript-wtfs.html (讚！)
 * https://stackoverflow.com/questions/2749952/what-are-the-top-javascript-pitfalls
 * https://secure.phabricator.com/book/phabflavor/article/javascript_pitfalls/
