@@ -2,6 +2,7 @@
 
 * [用十分鐘《讓你的專案一開始就搞砸》！](https://www.slideshare.net/ccckmit/ss-67392673)
 * [用20分鐘搞懂 《系統分析、軟體工程、專案管理與設計模式》](https://www.slideshare.net/ccckmit/20-57269452)
+* [用JavaScript 實踐《軟體工程》的那些事兒！](https://www.slideshare.net/ccckmit/javascript-73015924)
 * [用十分鐘瞭解《大學專題的那些事兒》！](https://www.slideshare.net/ccckmit/ss-67436152)
 * [假如我是一個 PM？ (軟體專案管理的那些事兒)](https://www.slideshare.net/ccckmit/pm-81399724)
 * [關於人才與組織 (一個大學資工老師的想法)](https://www.slideshare.net/ccckmit/ss-81262462)
