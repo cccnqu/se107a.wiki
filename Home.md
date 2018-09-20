@@ -57,6 +57,7 @@
 [Error]:error
 [Tracking]:tracking
 [Avoid]:avoid
+[Lousy]:lousy
 
 主題             | 說明       
 -----------------|-----------------------------------------------
