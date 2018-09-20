@@ -1,5 +1,6 @@
 # 糟糕的範例
 
+* [無瑕的程式碼 Clean Code 心得分享](https://www.slideshare.net/kylinfish/clean-code-72688451)
 * [周思博趣談軟體: 讓錯的程式看得出錯](http://chinesetrad.joelonsoftware.com/Articles/Wrong.html) (C 語言)
 * [糟糕的程式設計師有哪些招牌特質？](https://changyuheng.gitbooks.io/as-a-programmer/content/contents/zao_gao_de_cheng_shi_she_ji_shi_you_na_xie_zhao_pai_te_zhi_ff1f.html)
 * [工程師應該放心大膽地創造技術負債](https://medium.com/@p5d12000/%E5%B7%A5%E7%A8%8B%E5%B8%AB%E6%87%89%E8%A9%B2%E6%94%BE%E5%BF%83%E5%A4%A7%E8%86%BD%E5%9C%B0%E5%89%B5%E9%80%A0%E6%8A%80%E8%A1%93%E8%B2%A0%E5%82%B5-a8022d85810)
