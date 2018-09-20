@@ -72,6 +72,7 @@
 
 ## 教材來源
 
+* 網站 : [周思博趣談軟體](http://chinesetrad.joelonsoftware.com/index.html)
 * 電子書：[ProGit](https://git-scm.com/book/zh-tw/v1)
 * 紙本書：[GitHub入門與實踐](http://www.books.com.tw/products/CN11260570)
 * 紙本書：[构建之法（第三版）](https://book.douban.com/subject/25965995/)
