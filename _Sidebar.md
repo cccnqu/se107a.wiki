@@ -15,6 +15,8 @@
 * [實作](implementation)
     * [git](git)
     * [nodejs](nodejs)
+* [除錯](Debug)
+    * [Bug](bug)
 * [測試](test)
     * [TDD](tdd)
     * [CI/CD](ci)
