@@ -62,7 +62,7 @@
 -----------------|-----------------------------------------------
 [軟體工程概論]  | [Model] / [Requirement] / [Analysis] / [Implementation] /  [Test] / [Release]
 [程式實作]     | [C] / [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]  / [UI]
-[錯誤陷阱]     | [Error] / [Pitfall] / [Bug] / [Debug] / [Tracking] / [Avoid]
+[錯誤陷阱]     | [Lousy] / [Pitfall] / [Bug] / [Debug] / [Tracking] / [Avoid] / [Error] 
 [軟體測試]     | [TDD] / [CI] / [DevOps] / [Verification]
 [版本管理]     | [Git] / [Github] / [Gitflow] / [GithubFlow]
 [專案管理]     | [Team] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
