@@ -27,6 +27,16 @@
 * https://en.wikipedia.org/wiki/Butterfly_effect
 * https://en.wikipedia.org/wiki/Lorenz_system
 
+## Bug 範例
+
+JavaScript
+
+* https://www.dummies.com/web-design-development/javascript/10-common-javascript-bugs-and-how-to-avoid-them/
+* https://www.w3schools.com/js/js_mistakes.asp
+* https://gist.github.com/lsloan/f8c5ab552545ee968cca
+* https://rollbar.com/blog/top-10-javascript-errors/
+
+
 ## Bug 的歷史
 
 * https://en.wikipedia.org/wiki/List_of_software_bugs
