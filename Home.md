@@ -58,16 +58,21 @@
 [Tracking]:tracking
 [Avoid]:avoid
 [Lousy]:lousy
+[Algorithm]:algorithm
+[系統設計]:design
+[Data Structure]:dataStructure
+
 
 主題             | 說明       
 -----------------|-----------------------------------------------
 [軟體工程概論]  | [Model] / [Requirement] / [Analysis] / [Implementation] /  [Test] / [Release]
+[系統分析]     | [Database] / [Object] / [UML] / [Refactor]
+[系統設計]     | [Algorithm] / [Data Structure] / [DesignPattern] / [Architecture]
 [程式實作]     | [C] / [NodeJS] / [ElectronJS]/ [PhoneGap/Cordova] / [IDE]  / [UI]
 [錯誤陷阱]     | [Lousy] / [Pitfall] / [Bug] / [Debug] / [Tracking] / [Avoid] / [Error] 
 [軟體測試]     | [TDD] / [CI] / [DevOps] / [Verification]
 [版本管理]     | [Git] / [Github] / [Gitflow] / [GithubFlow]
 [專案管理]     | [Team] / [Schedule] / [RUP] / [Agile] / [XP] / [Scrum] / [Kanban]
-[系統分析]     | [Database] / [Object] / [UML] / [Refactor] / [DesignPattern] / [Architecture]
 [產品發行]     | [Build] / [Npm] / [WebHost] / [AppPublish] / [Document] / [Docker]
 
 ## 教材來源
