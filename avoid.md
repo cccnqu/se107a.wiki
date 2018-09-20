@@ -5,6 +5,12 @@
 > Debugging is twice as hard as writing the code in the first place. Therefore, if you write the code as cleverly as possible, you are, by definition, not smart enough to debug it.
 > Brian Kernighan and P.J. Plauger, The Elements of Programming Style
 
+## 排版要清楚
+
+1. 注意縮排
+2. 風格一致
+3. 註解良好，但不要畫蛇添足
+
 ## 使用語法檢查工具 (Lint)
 
 JavaScript
