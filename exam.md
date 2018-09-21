@@ -13,3 +13,8 @@
   * https://leetcode.com/tag/array/
   * https://leetcode.com/tag/graph/
   * https://leetcode.com/tag/hash-table/
+
+## 考試方式
+
+1. (組員) 隨機挑一題並實作
+2. (組長或組員) 撰寫單元測試程式
