@@ -12,6 +12,8 @@
 * [teddysoft:軟體開發成功的秘訣](https://www.slideshare.net/teddysoft/10published)
 * [徐曦 : 敏捷軟體開發方法與 Scrum 簡介](https://www.slideshare.net/hsuc12/scrum-25304588)
 * [Kyle Lin : 物件導向系統分析與設計（建國）](https://www.slideshare.net/lyhcode/ss-42378649)
+* [jiannrong : Relation3正規化](https://www.slideshare.net/jiannrong/relation3-presentation) (讚！)
+* [ccchen : 資料庫正規化](http://cc.cust.edu.tw/~ccchen/doc/db_04.pdf) (讚！)
 
 ## 參考投影片
 * [LECTURE NOTES ON SOFTWARE ENGINEERING Course Code: BCS-306](http://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf)
