@@ -9,7 +9,7 @@
 * [參考文獻](reference)
 * [程式幽默](humor)
 * [案例研究](case)
-* [學員成績](student)
 * [展示](demo)
 * [習題作業](exercise)
+* [考試測驗](exam)
 
