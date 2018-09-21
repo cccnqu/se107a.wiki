@@ -5,7 +5,6 @@
 * [用JavaScript 實踐《軟體工程》的那些事兒！](https://www.slideshare.net/ccckmit/javascript-73015924)
 * [用十分鐘瞭解《大學專題的那些事兒》！](https://www.slideshare.net/ccckmit/ss-67436152)
 * [假如我是一個 PM？ (軟體專案管理的那些事兒)](https://www.slideshare.net/ccckmit/pm-81399724)
-* [關於人才與組織 (一個大學資工老師的想法)](https://www.slideshare.net/ccckmit/ss-81262462)
 * [現代教育制度是怎樣形成的呢？ (從新教改革到普魯士的義務教育)](https://www.slideshare.net/ccckmit/ss-81261463)
 * [十分鐘讓程式人搞懂雲端平台與技術](https://www.slideshare.net/ccckmit/ss-70782470)
 * [用十分鐘將你的網站送上雲端](https://www.slideshare.net/ccckmit/ss-72398210)
