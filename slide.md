@@ -15,6 +15,7 @@
 * [jiannrong : Relation3正規化](https://www.slideshare.net/jiannrong/relation3-presentation) (讚！)
 * [ccchen : 資料庫正規化](http://cc.cust.edu.tw/~ccchen/doc/db_04.pdf) (讚！)
 * [Igor Crvenov : Refactoring Tips by Martin Fowler](https://www.slideshare.net/redigon/refactoring-1658371)
+* [soms_1 : Design Patterns](https://www.slideshare.net/soms_1/Design-Patterns-1033051)
 
 ## 參考投影片
 * [LECTURE NOTES ON SOFTWARE ENGINEERING Course Code: BCS-306](http://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf)
