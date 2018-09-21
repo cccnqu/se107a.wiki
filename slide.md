@@ -11,6 +11,7 @@
 * [Win Yu: 無瑕的程式碼 Clean Code 心得分享](https://www.slideshare.net/kylinfish/clean-code-72688451)
 * [teddysoft:軟體開發成功的秘訣](https://www.slideshare.net/teddysoft/10published)
 * [徐曦 : 敏捷軟體開發方法與 Scrum 簡介](https://www.slideshare.net/hsuc12/scrum-25304588)
+* [Kyle Lin : 物件導向系統分析與設計（建國）](https://www.slideshare.net/lyhcode/ss-42378649)
 
 ## 參考投影片
 * [LECTURE NOTES ON SOFTWARE ENGINEERING Course Code: BCS-306](http://www.vssut.ac.in/lecture_notes/lecture1428551142.pdf)
