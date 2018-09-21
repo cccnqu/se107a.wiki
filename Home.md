@@ -53,7 +53,7 @@
 [Pitfall]:pitfall
 [Debug]:debug
 [Architecture]:architecture
-[錯誤陷阱]:trap
+[錯誤陷阱]:pitfall
 [Error]:error
 [Tracking]:tracking
 [Avoid]:avoid
