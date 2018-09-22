@@ -6,10 +6,14 @@
 
 講解： git pull request 的用法和 node.js + mocha 的測試案例撰寫方式
 
-1. fork 我的專案
-2. 實作指定的 lodash 函數中挑選一個，並且用 mocha 的方式撰寫測試程式。
+1. Fork 我的專案
+2. 實作指定的 lodash 函數中挑選一個，並且用 Mocha 的方式撰寫測試程式。
 3. 讓 2 的程式符合 StandardJS 的語法規範。
 4. 將該專案 publish 在 npm 上
+5. 將該專案放到 github 上。
+6. 再挑一個 lodash 函數撰寫！
+7. 設定好 travisCI 的持續整合測試。
+8. 再次 publish 到 git + npm 上。
 
 ## 專案 2 -- 網站測試 (單元測試 + 系統測試 + 壓力測試)
 
