@@ -2,12 +2,16 @@
 
 以下習題必須在課堂上當場做完，隨堂測驗則是課堂上指定題目(有可能隨機從 npm 找個專案，像是 lodash，然後要求你實作其中一個函數)
 
+## 專案 0 -- 學習 mocha 的使用
+
+參考: https://mochajs.org/
+
 ## 專案 1 -- 單元測試 + git pull request
 
 講解： git pull request 的用法和 node.js + mocha 的測試案例撰寫方式
 
-1. Fork 我的專案
-2. 實作指定的 lodash 函數中挑選一個，並且用 Mocha 的方式撰寫測試程式。
+1. 實作指定的 lodash 函數中挑選一個，並且用 console.log 的方式印出測試結果。
+2. 改成用 Mocha 的方式撰寫測試程式。
 3. 讓 2 的程式符合 StandardJS 的語法規範。
 4. 將該專案 publish 在 npm 上
 5. 將該專案放到 github 上。
