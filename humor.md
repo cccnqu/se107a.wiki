@@ -4,6 +4,7 @@
 * https://www.facebook.com/yijing1/posts/10155642313309495
   * 林宜敬 -- 【令人難以理解的軟體工程師生涯】
 * [因代码不规范，码农枪击4名同事，一人情况危急](https://mp.weixin.qq.com/s/WwQPn_881H3Knen7KVqsxw)
+* [PTT: 我需要協助找出路](https://www.ptt.cc/bbs/Soft_Job/M.1537686974.A.C25.html)
 * https://www.facebook.com/ccckmit/posts/10155993781376893
 
 ```
