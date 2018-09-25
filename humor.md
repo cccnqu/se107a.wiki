@@ -5,6 +5,7 @@
   * 林宜敬 -- 【令人難以理解的軟體工程師生涯】
 * [因代码不规范，码农枪击4名同事，一人情况危急](https://mp.weixin.qq.com/s/WwQPn_881H3Knen7KVqsxw)
 * [PTT: 我需要協助找出路](https://www.ptt.cc/bbs/Soft_Job/M.1537686974.A.C25.html)
+  * [心智圖](https://embed.coggle.it/diagram/W6hVhQWWyd68783i/t/%E6%83%B3%E8%A6%81%E4%B8%80%E4%BB%BD%E5%B7%A5%E4%BD%9C%E5%95%8A%E5%95%8A%E5%95%8A%E5%95%8A!!/60358a9736d2f3eb40119912a090c2068434bbabf1ca27849581facf5add2636)
 * https://www.facebook.com/ccckmit/posts/10155993781376893
 
 ```
