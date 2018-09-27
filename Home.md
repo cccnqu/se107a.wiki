@@ -80,6 +80,7 @@
 * 網站 : [周思博趣談軟體](http://chinesetrad.joelonsoftware.com/index.html)
 * 電子書：[ProGit](https://git-scm.com/book/zh-tw/v1)
 * PDF版 : [Code Complete](http://aroma.vn/web/wp-content/uploads/2016/11/code-complete-2nd-edition-v413hav.pdf)
+  * [簡體中文紙版](https://www.amazon.cn/gp/product/B0061XKRXA/ref=as_li_ss_tl?ie=UTF8&camp=536&creative=3132&creativeASIN=B0061XKRXA&linkCode=as2&tag=bringmeluck-23)
 * 紙本書：[GitHub入門與實踐](http://www.books.com.tw/products/CN11260570)
 * 紙本書：[构建之法（第三版）](https://book.douban.com/subject/25965995/)
 * 線上課程：[CS 6300: Software Development Process (Software Engineering: Concepts and Practice)](https://www.udacity.com/course/software-development-process--ud805)
