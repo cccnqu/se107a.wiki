@@ -25,3 +25,62 @@
 # Go
 
 * http://devs.cloudimmunity.com/gotchas-and-common-mistakes-in-go-golang/
+
+
+## JavaScript 陷阱範例
+
+```
+D:\test>node
+> 0.1+0.2
+0.30000000000000004
+> (0.1+0.2)===0.3
+false
+> 3 == "3"
+true
+> '' == 0
+true
+> 0 == ''
+true
+> 1 == ''
+false
+> null == undefined
+true
+> null === undefined
+false
+> '  \r\n ' == 0
+true
+> {} == {}
+false
+> {} === {}
+false
+> function f() {
+... return
+... {
+..... a:3
+..... }
+... }
+undefined
+> f()
+undefined
+> typeof NaN
+'number'
+> typeof []
+'object'
+> typeof null
+'object'
+> typeof undefined
+'undefined'
+> parseInt('2.57')
+2
+> parseInt('2 is a prime number')
+2
+> parseInt('015')
+15
+> parseInt('015', 8)
+13
+> for( var i in [ 21, 22, 23 ] ) { console.log( i ); };
+0
+1
+2
+undefined
+```
