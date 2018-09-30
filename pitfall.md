@@ -29,7 +29,7 @@
 
 ## JavaScript 陷阱範例
 
-```
+```js
 D:\test>node
 > 0.1+0.2
 0.30000000000000004
@@ -83,4 +83,10 @@ undefined
 1
 2
 undefined
+> var a = [ 30, 31, 32]
+undefined
+> a.name = 3
+3
+> a
+[ 30, 31, 32, name: 3 ]
 ```
